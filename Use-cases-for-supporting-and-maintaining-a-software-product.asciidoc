@@ -1,0 +1,33 @@
+We need the levels of visibility, traceability and analytics which modern application performance monitoring (APM) tools (such as Dynatrace, New Relic, Application Insights, and others) provide.
+
+In our case, it will be Application Insights we are using. Some relevant and comparable information, on what we should expect from Application Insights, can be found here:
+
+https://docs.microsoft.com/en-us/azure/azure-monitor/app/usage-flows
+
+https://docs.microsoft.com/en-us/azure/azure-monitor/app/overview-dashboard
+
+https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-map
+
+The APM tools, and expected usage, fit into the Operate phase of a DevOps lifecycle. There are use cases we should consider for monitoring, detection, diagnostics, measurement and learning, amongst others and we should expect features/stories for these, along with demos of how we have met these requirements.
+
+The draft outline of stories, for different needs, is as follows:
+
+Product Manager	
+As a Product Manager, I want to be able to view customer experience, usage and business metrics for the product
+As a Product Manager, I want to be able to view end-user technology metrics.
+As a Product Manager, I want to be able to view overall real-time system health, availability and throughput.
+As a Product Manager, I want to be able to obtain real-time system measurement against agreed NFR's.
+As a Product Manager, I want to be alerted to any system outage.
+
+Support Developer	As a Support Developer, I want to be able to monitor overall real-time software application performance and identify potential bottlenecks.
+As a Support Developer, I want to be alerted when software application performance nears or breaches agreed thresholds.
+As a Support Developer, I want to be able to monitor overall real-time infrastructure performance and identify potential bottlenecks.
+As a Support Developer, I want to be alerted when infrastructure indicators are nearing or breaching agreed thresholds.
+As a Support Developer, I want to be able to review and enhance the system monitoring and alerting strategy.
+
+As a Support Developer, I want to be able to immediately reconcile user activity to application logs.
+As a Support Developer, I want to be able to immediately reconcile a user issue to application logs, to troubleshoot the issue.
+As a Support Developer, I want to be able to immediately reconcile application log information to the corresponding application code.
+
+As a Support Developer, I want synthetic or ping type tests, to routinely exercise all system touchpoints and pre-empt any customer issues.
+++++
